@@ -1,0 +1,1821 @@
+{
+  "version": "1.1.0",
+  "icons": [
+    {
+      "id": "account-login",
+      "name": "登录",
+      "group": "其他",
+      "keywords": "登录 account-login 其他",
+      "color": "#42dbff",
+      "mask": "000000ffffffffff0000000000000000ff00000000009f0900ff00ffffffffffaa00ff0000000000a50900ff0000000000000000ff00000000ffffffffff00000000000000000000"
+    },
+    {
+      "id": "account-logout",
+      "name": "退出",
+      "group": "其他",
+      "keywords": "退出 account-logout 其他",
+      "color": "#42dbff",
+      "mask": "000000ffffffffff0000000000000000ff00099f0000000000ff00aaffffffffff00ff0009a50000000000ff0000000000000000ff00000000ffffffffff00000000000000000000"
+    },
+    {
+      "id": "action-redo",
+      "name": "重做",
+      "group": "其他",
+      "keywords": "重做 action-redo 其他",
+      "color": "#42dbff",
+      "mask": "0000000000000000000055cef6cd500000002e4d104fe5ff4200000c00000047ffc200000000000007fff800000000000080ffff8000000000000080800000000000000000000000"
+    },
+    {
+      "id": "action-undo",
+      "name": "撤销",
+      "group": "其他",
+      "keywords": "撤销 action-undo 其他",
+      "color": "#42dbff",
+      "mask": "000000000000000000000055cef6cd500000004bffe24d104f280000c8ff3c0000000b0000fbff02000000000080ffff800000000000008080000000000000000000000000000000"
+    },
+    {
+      "id": "align-center",
+      "name": "居中",
+      "group": "其他",
+      "keywords": "居中 align-center 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffffffffff0000000000000000000000ffffffffffff0000000000000000000000ffffffffffffffff0000000000000000000000ffffffffffff0000000000000000000000"
+    },
+    {
+      "id": "align-left",
+      "name": "左对齐",
+      "group": "其他",
+      "keywords": "左对齐 align-left 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffffffffff00000000000000000000ffffffffffff000000000000000000000000ffffffffffffffff00000000000000000000ffffffffffff000000000000000000000000"
+    },
+    {
+      "id": "align-right",
+      "name": "右对齐",
+      "group": "其他",
+      "keywords": "右对齐 align-right 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffffffffff000000000000000000000000ffffffffffff00000000000000000000ffffffffffffffff000000000000000000000000ffffffffffff00000000000000000000"
+    },
+    {
+      "id": "aperture",
+      "name": "光圈",
+      "group": "其他",
+      "keywords": "光圈 aperture 其他",
+      "color": "#42dbff",
+      "mask": "000063e0e49e0000001fb21d7afcb42c1800a8ffd103334d88a000f5b414000000dde4006b1a1d000030fff0003fee7800000000000022f0ca1fffffe91f000032c31bc39d130000"
+    },
+    {
+      "id": "arrow-bottom",
+      "name": "下箭头",
+      "group": "方向",
+      "keywords": "下箭头 arrow-bottom 方向 箭头",
+      "color": "#ffffff",
+      "mask": "000000ff0000000000000000ff0000000000000000ff0000000000000000ff0000000000000000ff00000000000094ffffff960000000003beffbe0300000000000eb81100000000"
+    },
+    {
+      "id": "arrow-circle-bottom",
+      "name": "圆形下箭头",
+      "group": "方向",
+      "keywords": "圆形下箭头 arrow-circle-bottom 方向 箭头",
+      "color": "#ffffff",
+      "mask": "0018b4ececb115000018e7ff0000ffe21200a4ffff0000ffff9900e6ffff0000ffffe200e57f000000007fe400a0ff7a00007aff9d0015e9ff7b7bffe31300001ab6eeecb0170000"
+    },
+    {
+      "id": "arrow-circle-left",
+      "name": "圆形左箭头",
+      "group": "方向",
+      "keywords": "圆形左箭头 arrow-circle-left 方向 箭头",
+      "color": "#ffffff",
+      "mask": "0018b4ececb115000018e7ff80ffffe21200a4ff8000ffffff9900e6800000000000e200e57d0000000000e300a0ff7a00ffffff9d0015e9ff7bffffe31300001ab6eeecb0170000"
+    },
+    {
+      "id": "arrow-circle-right",
+      "name": "圆形右箭头",
+      "group": "方向",
+      "keywords": "圆形右箭头 arrow-circle-right 方向 箭头",
+      "color": "#ffffff",
+      "mask": "0018b4ececb115000018e7ffff80ffe21200a4ffffff0085ff9900e600000000008be200e5000000000080e300a0ffffff0080ff9d0015e9ffff80ffe31300001ab6eeecb0170000"
+    },
+    {
+      "id": "arrow-circle-top",
+      "name": "圆形上箭头",
+      "group": "方向",
+      "keywords": "圆形上箭头 arrow-circle-top 方向 箭头",
+      "color": "#ffffff",
+      "mask": "0018b4ececb115000018e7ff8080ffe21200a4ff80000085ff9900e680000000008be200e5ffff0000ffffe400a0ffff0000ffff9d0015e9ff0000ffe31300001ab6eeecb0170000"
+    },
+    {
+      "id": "arrow-left",
+      "name": "左箭头",
+      "group": "方向",
+      "keywords": "左箭头 arrow-left 方向 箭头",
+      "color": "#ffffff",
+      "mask": "0000000000000000000003970000000000000ec0ff000000000000b2ffffffffffffff000ec0ff00000000000000039e000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "arrow-right",
+      "name": "右箭头",
+      "group": "方向",
+      "keywords": "右箭头 arrow-right 方向 箭头",
+      "color": "#ffffff",
+      "mask": "0000000000000000000000000000970300000000000000ffc00e00ffffffffffffffb2000000000000ffc00e0000000000009e030000000000000000000000000000000000000000"
+    },
+    {
+      "id": "arrow-thick-bottom",
+      "name": "粗下箭头",
+      "group": "方向",
+      "keywords": "粗下箭头 arrow-thick-bottom 方向 箭头",
+      "color": "#ffffff",
+      "mask": "000000ffff00000000000000ffff00000000000000ffff00000000000000ffff00000000000000ffff00000000007cffffffff800000000074ffff87000000000000748700000000"
+    },
+    {
+      "id": "arrow-thick-left",
+      "name": "粗左箭头",
+      "group": "方向",
+      "keywords": "粗左箭头 arrow-thick-left 方向 箭头",
+      "color": "#ffffff",
+      "mask": "00000000000000000000007f0000000000000074ff00000000000074ffffffffffffff0080ffffffffffffff00008bff00000000000000008b000000000000000000000000000000"
+    },
+    {
+      "id": "arrow-thick-right",
+      "name": "粗右箭头",
+      "group": "方向",
+      "keywords": "粗右箭头 arrow-thick-right 方向 箭头",
+      "color": "#ffffff",
+      "mask": "00000000000000000000000000007f0000000000000000ff740000ffffffffffffff7400ffffffffffffff80000000000000ff8b000000000000008b000000000000000000000000"
+    },
+    {
+      "id": "arrow-thick-top",
+      "name": "粗上箭头",
+      "group": "方向",
+      "keywords": "粗上箭头 arrow-thick-top 方向 箭头",
+      "color": "#ffffff",
+      "mask": "000000877400000000000087ffff740000000081ffffffff740000000000ffff00000000000000ffff00000000000000ffff00000000000000ffff00000000000000ffff00000000"
+    },
+    {
+      "id": "arrow-top",
+      "name": "上箭头",
+      "group": "方向",
+      "keywords": "上箭头 arrow-top 方向 箭头",
+      "color": "#ffffff",
+      "mask": "000011b50b000000000003c4ffba020000000096ffffff93000000000000ff0000000000000000ff0000000000000000ff0000000000000000ff0000000000000000ff0000000000"
+    },
+    {
+      "id": "audio-spectrum",
+      "name": "音频频谱",
+      "group": "影音",
+      "keywords": "音频频谱 audio-spectrum 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "00000000ff000000000000ff00ff000000000000ff00ff00ff0000ff00ff00ff00ff0000ff00ff00ff00ff00000000ff00ff00ff00000000ff00ff0000000000000000ff00000000"
+    },
+    {
+      "id": "audio",
+      "name": "音频",
+      "group": "影音",
+      "keywords": "音频 audio 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "000000000000000000449400000000942900c3643807003067b100f80fe81019e211ee00e31fc91819c522e1008f8a0c00000b8e9800136200000000601000000000000000000000"
+    },
+    {
+      "id": "badge",
+      "name": "勋章",
+      "group": "其他",
+      "keywords": "勋章 badge 其他",
+      "color": "#42dbff",
+      "mask": "00004fd7d64a0000000000e4ffffdd0000000000e1ffffdf00000000004fd9d14a0000000000000f1000000000000000ffff00000000000000ffff000000000000007f8200000000"
+    },
+    {
+      "id": "ban",
+      "name": "禁止",
+      "group": "其他",
+      "keywords": "禁止 ban 其他",
+      "color": "#42dbff",
+      "mask": "0018b4ececb115000018e6821622abe21100a26e000044eb9c9b00e7120042ed3c14e400e6103fee410018e3009f9bec4200007d9b0017e994001d88e01100001ab6eeebb0150000"
+    },
+    {
+      "id": "bar-chart",
+      "name": "柱状图",
+      "group": "数据",
+      "keywords": "柱状图 bar-chart 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "ff00000000ffff0000ff00000000ffff0000ff00ffff00ffff0000ff00ffff00ffff0000ff00ffff00ffff0000ff0000000000000000ffffffffffffffff00000000000000000000"
+    },
+    {
+      "id": "basket",
+      "name": "篮子",
+      "group": "生活",
+      "keywords": "篮子 basket 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "000000998600000000000071c4c464000000004de11515de300000ffffffffffffffff0001ffffffffffff000000ff32ffff32ff000000ff32ffff32ff000000fffffffffffc0000"
+    },
+    {
+      "id": "battery-empty",
+      "name": "电池空",
+      "group": "设备",
+      "keywords": "电池空 battery-empty 设备 智能家居 硬件 电量 储能",
+      "color": "#42dbff",
+      "mask": "000000000000000000ffffffffffffff0000ff0000000000ff0000ff0000000000ffff00ff0000000000ffff00ff0000000000ff0000ffffffffffffff0000000000000000000000"
+    },
+    {
+      "id": "battery-full",
+      "name": "电池满",
+      "group": "设备",
+      "keywords": "电池满 battery-full 设备 智能家居 硬件 电量 储能",
+      "color": "#42dbff",
+      "mask": "000000000000000000ffffffffffffff0000ffffffffffffff0000ffffffffffffffff00ffffffffffffffff00ffffffffffffff0000ffffffffffffff0000000000000000000000"
+    },
+    {
+      "id": "beaker",
+      "name": "烧杯",
+      "group": "其他",
+      "keywords": "烧杯 beaker 其他",
+      "color": "#42dbff",
+      "mask": "02e6ffffffffd400000000ff0000ff000000000ef80000f70c0000008b8400008c8100001ee80d000013e61600a5ffffffffffffa000f3ffffffffffffef0078f7fffffffff67400"
+    },
+    {
+      "id": "bell",
+      "name": "铃铛",
+      "group": "生活",
+      "keywords": "铃铛 bell 生活 家庭 日常 通知 提醒",
+      "color": "#55ef90",
+      "mask": "00004fd7d64a0000000000e8ffffdd0000000014ffffffff1100000074ffffffff6a000035fcfffffffff72d00dcffffffffffffdb00000000000000000000000000d3ce00000000"
+    },
+    {
+      "id": "bluetooth",
+      "name": "蓝牙",
+      "group": "设备",
+      "keywords": "蓝牙 bluetooth 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "000080a70c00000000000f80d5dc3800000000c0db8060f82800000020e5d5cb300000000020e0d5ca2b00000000c0e08060f8270000001080d5dc38000000000080a70c00000000"
+    },
+    {
+      "id": "bold",
+      "name": "粗体",
+      "group": "其他",
+      "keywords": "粗体 bold 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffffd64a00002fffff002fffdd000000ffff0031ffe5000000ffffffffffd4110000ffff00007bffb40000ffff000011fff30031ffff00007dffba00fffffffffff8b01800"
+    },
+    {
+      "id": "bolt",
+      "name": "闪电",
+      "group": "设备",
+      "keywords": "闪电 bolt 设备 智能家居 硬件 电力 用电 功率 充电",
+      "color": "#42dbff",
+      "mask": "0000004c0000000000000007e2000000000000007fff0000000000001df8ffffb300000000b3fffff81d000000000000ff8000000000000000e207000000000000004c0000000000"
+    },
+    {
+      "id": "book",
+      "name": "图书",
+      "group": "生活",
+      "keywords": "图书 book 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "c6ffffff0000e60000ffffffff0000ff0000ffffffff7f7fff0000ffffffffffffff0000ffffffffffffff0000ffffffffffffff0000f830000000000000008affffffffffff0000"
+    },
+    {
+      "id": "bookmark",
+      "name": "书签",
+      "group": "生活",
+      "keywords": "书签 bookmark 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "0000ffffffff0000000000ffffffff0000000000ffffffff0000000000ffffffff0000000000ffffffff0000000000ffffffff0000000000ff7f80ff000000000080000080000000"
+    },
+    {
+      "id": "box",
+      "name": "箱子",
+      "group": "其他",
+      "keywords": "箱子 box 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffffffffff00000000000000000000ffffff0000f8ffff00ffffffffffffffff00ffffffffffffffff00ffffffffffffffff00ffffffffffffffff00ffffffffffffffff00"
+    },
+    {
+      "id": "briefcase",
+      "name": "公文包",
+      "group": "其他",
+      "keywords": "公文包 briefcase 其他",
+      "color": "#42dbff",
+      "mask": "0000d4ffffce0000000000ff0000ff000000ffffffffffffffff00ffffffffffffffff00e7ffffffffffffe600000000000000000000ffffffffffffffff00ffffffffffffffff00"
+    },
+    {
+      "id": "british-pound",
+      "name": "英镑",
+      "group": "数据",
+      "keywords": "英镑 british-pound 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "00003bdad8550000000000d63327e30000000000fa0a00000000000000db2e000000000000ffffffff00000000000fea0c000000000000af7500000000000001ffffffffffff0000"
+    },
+    {
+      "id": "browser",
+      "name": "浏览器",
+      "group": "其他",
+      "keywords": "浏览器 browser 其他",
+      "color": "#42dbff",
+      "mask": "efffffffffffffe800ff64ff30000034ff00ffffffffffffffff00ff000000000000ff00ff000000000000ff00ff000000000000ff00ff000000000000ff00f8fffffffffffff800"
+    },
+    {
+      "id": "brush",
+      "name": "画笔",
+      "group": "其他",
+      "keywords": "画笔 brush 其他",
+      "color": "#42dbff",
+      "mask": "00000000000059b200000000000aa0fd380000000030daff8400000000001ac2ca040000004afe9a212100000000b1ffed000000000022f5ff9f0000000000b9f3a4130000000000"
+    },
+    {
+      "id": "bug",
+      "name": "虫子",
+      "group": "其他",
+      "keywords": "虫子 bug 其他",
+      "color": "#42dbff",
+      "mask": "000077c06f000000000000fbfff100000000da8de6ffe38fdb00001ad0ffffffcd180000eefffe22ffffe0000014fbfc00fff7120000ebc1fc00ffbff00b00000683007004000000"
+    },
+    {
+      "id": "bullhorn",
+      "name": "扩音器",
+      "group": "影音",
+      "keywords": "扩音器 bullhorn 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "000000002e00ff0000000031b9ff00ff0000ffffffffff00ff0000ffffffffff00ff000000d288c8fd00ff000000709f004800ff00000015dc000000000000000000000000000000"
+    },
+    {
+      "id": "calculator",
+      "name": "计算器",
+      "group": "设备",
+      "keywords": "计算器 calculator 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "ffffffffffffff0000ff0000000000ff0000ff0000000000ff0000ffffffffffffff0000ff00ff00ff00ff0000ffffffffff00ff0000ff00ff00ff00ff0000ffffffffffffff0000"
+    },
+    {
+      "id": "calendar",
+      "name": "日历",
+      "group": "生活",
+      "keywords": "日历 calendar 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "ffffffffffffff0000ffffffffffffff0000000000000000000000ffffffffffffff0000ff00ff00ff00ff0000ffffffffffffff0000ff00ff00ffffff0000ffffffffffffff0000"
+    },
+    {
+      "id": "camera-slr",
+      "name": "相机",
+      "group": "设备",
+      "keywords": "相机 camera-slr 设备 智能家居 硬件 摄像头 监控",
+      "color": "#42dbff",
+      "mask": "00000045ffff430000000000bfffffbb000088ffffffffffffff00fa62ffaf2929b5ff00ffffff16d4ce22ff00ffffff1cd3ce1fff00ffffffb0272fb5ff00ffffffffffffffff00"
+    },
+    {
+      "id": "caret-bottom",
+      "name": "下三角",
+      "group": "方向",
+      "keywords": "下三角 caret-bottom 方向 箭头",
+      "color": "#ffffff",
+      "mask": "00000000000000000000000000000000000080ffffffffffff80000080ffffffff800000000080ffff80000000000000808000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "caret-left",
+      "name": "左三角",
+      "group": "方向",
+      "keywords": "左三角 caret-left 方向 箭头",
+      "color": "#ffffff",
+      "mask": "0000000000800000000000000080ff00000000000080ffff000000000080ffffff000000000080ffffff00000000000080ffff0000000000000080ff000000000000000080000000"
+    },
+    {
+      "id": "caret-right",
+      "name": "右三角",
+      "group": "方向",
+      "keywords": "右三角 caret-right 方向 箭头",
+      "color": "#ffffff",
+      "mask": "0000800000000000000000ff8000000000000000ffff80000000000000ffffff800000000000ffffff800000000000ffff80000000000000ff800000000000000080000000000000"
+    },
+    {
+      "id": "caret-top",
+      "name": "上三角",
+      "group": "方向",
+      "keywords": "上三角 caret-top 方向 箭头",
+      "color": "#ffffff",
+      "mask": "000000000000000000000000000000000000000000808000000000000080ffff800000000080ffffffff80000080ffffffffffff8000000000000000000000000000000000000000"
+    },
+    {
+      "id": "cart",
+      "name": "购物车",
+      "group": "生活",
+      "keywords": "购物车 cart 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "000000000000000000f0ffed1600000000000000d3ffffffffcf00000080ffffffff7f0000002dffffffff2900000000000000000000000000980000980000000000000000000000"
+    },
+    {
+      "id": "chat",
+      "name": "聊天",
+      "group": "其他",
+      "keywords": "聊天 chat 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffff00000000ffff00000000000000ffff00ffffffffff00ffff00ffffffffff00800000ffffffffff00000000ffffffffff00000000000000008000000000000000000000"
+    },
+    {
+      "id": "check",
+      "name": "对勾",
+      "group": "其他",
+      "keywords": "对勾 check 其他",
+      "color": "#42dbff",
+      "mask": "000000000000000000000000000028bc0f000000000029ecff930024bd1129eaffd21000c3ffd1ecffcf11000027ecffffcf110000000028e5ce1100000000000012050000000000"
+    },
+    {
+      "id": "chevron-bottom",
+      "name": "下折线",
+      "group": "方向",
+      "keywords": "下折线 chevron-bottom 方向 箭头",
+      "color": "#ffffff",
+      "mask": "0000000000000000001bc11b00001bc11b00bfffdf1b1bdfffbf0020e0ffdedeffe020000020dfffffdf200000000020dfdf20000000000000202000000000000000000000000000"
+    },
+    {
+      "id": "chevron-left",
+      "name": "左折线",
+      "group": "方向",
+      "keywords": "左折线 chevron-left 方向 箭头",
+      "color": "#ffffff",
+      "mask": "00000000807f00000000000080ffff3b0000000080ffff800000000080ffff8b000000000080ffff7f00000000000080ffff7400000000000080ffff3b0000000000008080000000"
+    },
+    {
+      "id": "chevron-right",
+      "name": "右折线",
+      "group": "方向",
+      "keywords": "右折线 chevron-right 方向 箭头",
+      "color": "#ffffff",
+      "mask": "001bc020000000000000bfffe02000000000001fe4ffdf2000000000001fe4ffdf20000000001be0ffdf200000001be0ffdf2000000000bfffe02000000000001fc4200000000000"
+    },
+    {
+      "id": "chevron-top",
+      "name": "上折线",
+      "group": "方向",
+      "keywords": "上折线 chevron-top 方向 箭头",
+      "color": "#ffffff",
+      "mask": "000000000000000000000000808000000000000080ffff800000000080ffffffff8000007fffff7f80ffff800080ff8b00008bff8000004600000000460000000000000000000000"
+    },
+    {
+      "id": "circle-check",
+      "name": "圆形对勾",
+      "group": "其他",
+      "keywords": "圆形对勾 circle-check 其他",
+      "color": "#42dbff",
+      "mask": "0018b4ececb115000017e7fffffff7db1000a4fffffff944859900e5fa80f3434cfae100e5fa4a0f4bfaffe3009ffffa80faffff9c0015e9ffffffffe31300001ab6eeecb0170000"
+    },
+    {
+      "id": "circle-x",
+      "name": "圆形叉",
+      "group": "其他",
+      "keywords": "圆形叉 circle-x 其他",
+      "color": "#42dbff",
+      "mask": "0018b4ececb115000017e7f0fffff0e31000a4f516bbb918f79900e5ffbd0f11bfffe100e4ffbe1111c3ffe3009ff517b8b617f69c0015e9f0ffffefe31300001ab6eeecb0170000"
+    },
+    {
+      "id": "clipboard",
+      "name": "剪贴板",
+      "group": "其他",
+      "keywords": "剪贴板 clipboard 其他",
+      "color": "#42dbff",
+      "mask": "000000cc0000000000fd00fffffd00fd0000ff0000000000ff0000ffffffffffffff0000ffffffffffffff0000ffffffffffffff0000ffffffffffffff0000fefffffffffffd0000"
+    },
+    {
+      "id": "clock",
+      "name": "时钟",
+      "group": "生活",
+      "keywords": "时钟 clock 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "0018b4ececb115000018e682181884e21100a371008080007a9c00e6130080850018e300e416002fd30a18e200a07600000d007d9b0015e884161d8ae21000001ab6eeebb0150000"
+    },
+    {
+      "id": "cloud-download",
+      "name": "云下载",
+      "group": "天气",
+      "keywords": "云下载 cloud-download 天气 气象 环境 水 湿度",
+      "color": "#ffbf40",
+      "mask": "000028b6efb01a00000000ccffffffb600004fd7fffffffff80000e4ffff76007cff9600e6fffe04de08fff30000000001ff00000000000020e3ffdf20000000000020c320000000"
+    },
+    {
+      "id": "cloud-upload",
+      "name": "云上传",
+      "group": "天气",
+      "keywords": "云上传 cloud-upload 天气 气象 环境 水 湿度",
+      "color": "#ffbf40",
+      "mask": "000028b6efb01a00000000ccffffffb600004fd7fffffffff80000e4ffffe040e0ff9600e6ffe0203e20e0f4000000007fff74000000000074ffffff74000000000000f000000000"
+    },
+    {
+      "id": "cloud",
+      "name": "云朵",
+      "group": "天气",
+      "keywords": "云朵 cloud 天气 气象 环境 水 湿度",
+      "color": "#ffbf40",
+      "mask": "000000000000000000000028b6efb01a00000000ccffffffb600004fd7fffffffff80000e4ffffffffffff9600e1fffffffffffff2004fd8ffffffffff8100000000000000000000"
+    },
+    {
+      "id": "cloudy",
+      "name": "多云",
+      "group": "天气",
+      "keywords": "多云 cloudy 天气 气象 环境 水 湿度",
+      "color": "#ffbf40",
+      "mask": "1db3f1bb1900000000c1ff9c3f0700000000f59b28b6efb01a00004703ccffffffb600004fd7fffffffff80000e4ffffffffffff9600e1fffffffffffff2004fd8ffffffffff8100"
+    },
+    {
+      "id": "code",
+      "name": "代码",
+      "group": "其他",
+      "keywords": "代码 code 其他",
+      "color": "#42dbff",
+      "mask": "000000000000000000000000003fc000000040c00000bd40c04000c0400037c80040c000c04000bf400040c0003fbf37c80000c040000000bf400000000000000000000000000000"
+    },
+    {
+      "id": "cog",
+      "name": "齿轮",
+      "group": "设备",
+      "keywords": "齿轮 cog 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "001b00b2b1001b00000ff5dafefcdbf30a0000d1ff9596ffcf0000b5ffa70000adffb500b5ffa90000acffb50000d1ff9498ffd000000ff5dafcfcdbf40b00001c00b4b1001d0000"
+    },
+    {
+      "id": "collapse-down",
+      "name": "向下折叠",
+      "group": "方向",
+      "keywords": "向下折叠 collapse-down 方向 箭头",
+      "color": "#ffffff",
+      "mask": "ffffffffffffffff00ffffffffffffffff00000000000000000000000080ffff80000000000000808000000000000000000000000000000000000000000000ffffffffffffffff00"
+    },
+    {
+      "id": "collapse-left",
+      "name": "向左折叠",
+      "group": "方向",
+      "keywords": "向左折叠 collapse-left 方向 箭头",
+      "color": "#ffffff",
+      "mask": "ff0000000000ffff00ff0000000000ffff00ff0000007f00ffff00ff00007fff00ffff00ff00007fff00ffff00ff0000007f00ffff00ff0000000000ffff00ff0000000000ffff00"
+    },
+    {
+      "id": "collapse-right",
+      "name": "向右折叠",
+      "group": "方向",
+      "keywords": "向右折叠 collapse-right 方向 箭头",
+      "color": "#ffffff",
+      "mask": "ffff0000000000ff00ffff0000000000ff00ffff0080000000ff00ffff00ff800000ff00ffff00ff800000ff00ffff0080000000ff00ffff0000000000ff00ffff0000000000ff00"
+    },
+    {
+      "id": "collapse-up",
+      "name": "向上折叠",
+      "group": "方向",
+      "keywords": "向上折叠 collapse-up 方向 箭头",
+      "color": "#ffffff",
+      "mask": "ffffffffffffffff00000000000000000000000000000000000000000000808000000000000080ffff80000000000000000000000000ffffffffffffffff00ffffffffffffffff00"
+    },
+    {
+      "id": "command",
+      "name": "命令",
+      "group": "其他",
+      "keywords": "命令 command 其他",
+      "color": "#42dbff",
+      "mask": "86ff820086ff820000f14af600fb4cee00008affffffffff8200000000ff00ff0000000086ffffffffff820000f14af800f84cee00008aff82008aff820000000000000000000000"
+    },
+    {
+      "id": "comment-square",
+      "name": "评论",
+      "group": "其他",
+      "keywords": "评论 comment-square 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffffffffff00ffffffffffffffff00ffffffffffffffff00ffffffffffffffff00ffffffffffffffff00ffffffffffffffff0000000000000081ff00000000000000008700"
+    },
+    {
+      "id": "compass",
+      "name": "指南针",
+      "group": "生活",
+      "keywords": "指南针 compass 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "0018b4ececb115000018e682181884e21100a371002a80ad7a9c00e71229d8da7e18e300e5177fd8da2818e300a076ae802a007d9b0015e884161d8ae21000001ab6eeebb0150000"
+    },
+    {
+      "id": "contrast",
+      "name": "对比度",
+      "group": "其他",
+      "keywords": "对比度 contrast 其他",
+      "color": "#42dbff",
+      "mask": "0018b4ececb115000018e7ffff1884e21100a3ffffff00007a9c00e6ffffff000019e400e5ffffff000019e400a0ffffff00007d9b0015e9ffff1c8ae21000001ab6eeebb0150000"
+    },
+    {
+      "id": "copywriting",
+      "name": "文稿",
+      "group": "其他",
+      "keywords": "文稿 copywriting 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffffffffff00000000000000000000ffffffffff00000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000ffffffffffff009800"
+    },
+    {
+      "id": "credit-card",
+      "name": "信用卡",
+      "group": "数据",
+      "keywords": "信用卡 credit-card 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "000000000000000000fdfffffffffffffd00000000000000000000ffffffffffffffff00ffffffffffffffff00ff00ff00ffffffff00fefffffffffffffd00000000000000000000"
+    },
+    {
+      "id": "crop",
+      "name": "裁剪",
+      "group": "其他",
+      "keywords": "裁剪 crop 其他",
+      "color": "#42dbff",
+      "mask": "00ff0000000020a000ffffffffffffff200000ff00001bc0ff000000ff001bc51fff000000ff1bc51f00ff000000ffc4200000ff000000ffffffffffffff00000000000000ff0000"
+    },
+    {
+      "id": "dashboard",
+      "name": "仪表盘",
+      "group": "设备",
+      "keywords": "仪表盘 dashboard 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "0018b4ececb115000018e682181884e21100a271004c4c007a9b00e616ca39009818e200e41635ffce0018e2009f7600d4cc007d9b0015e884161d8ae21000001ab6eeebb0150000"
+    },
+    {
+      "id": "data-transfer-download",
+      "name": "数据下载",
+      "group": "数据",
+      "keywords": "数据下载 data-transfer-download 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "000000ffff00000000000000ffff00000000000000ffff000000000080ffffffff80000000008bffff8b0000000000008b8b00000000000000000000000000ffffffffffffffff00"
+    },
+    {
+      "id": "data-transfer-upload",
+      "name": "数据上传",
+      "group": "数据",
+      "keywords": "数据上传 data-transfer-upload 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "ffffffffffffffff000000000000000000000000007f7f00000000000074ffff740000000074ffffffff740000000000ffff00000000000000ffff00000000000000ffff00000000"
+    },
+    {
+      "id": "delete",
+      "name": "删除",
+      "group": "其他",
+      "keywords": "删除 delete 其他",
+      "color": "#42dbff",
+      "mask": "0000000000000000000054fff0fffff0ff0015eaf516bbb918f700a9ffffbd0f11bfff00a9ffffbe1111c3ff0015ecf517b8b617f6000054fff0ffffefff00000000000000000000"
+    },
+    {
+      "id": "dial",
+      "name": "旋钮",
+      "group": "设备",
+      "keywords": "旋钮 dial 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "0000000000000000000018b4ececb115000018e682181884e21100a27161acad5b7a9b00e611f1ffffe619e3000000e4ffffdf00000000004fd9d14a000000000000000000000000"
+    },
+    {
+      "id": "document",
+      "name": "文档",
+      "group": "其他",
+      "keywords": "文档 document 其他",
+      "color": "#42dbff",
+      "mask": "ffffff007f00000000ffffff00ff74000000ff00ff00ffff740000ffffff000000000000ff00ffffffffff0000ffffffffffffff0000ff00000000ffff0000ffffffffffffff0000"
+    },
+    {
+      "id": "dollar",
+      "name": "美元",
+      "group": "数据",
+      "keywords": "美元 dollar 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "000000ff000000000000bbffffffba00000000fe040000ff00000000cac487530800000000095386c5c100000000ff000006fc00000000beffffffb3000000000000ff0000000000"
+    },
+    {
+      "id": "double-quote-sans-left",
+      "name": "左双引号",
+      "group": "其他",
+      "keywords": "左双引号 double-quote-sans-left 其他",
+      "color": "#42dbff",
+      "mask": "000000000000000000ffffff0000ffffff00ffffff0000ffffff00ffffff0000ffffff00ffff800000ffff8000ff8b000000ff8b00008b000000008b000000000000000000000000"
+    },
+    {
+      "id": "double-quote-sans-right",
+      "name": "右双引号",
+      "group": "其他",
+      "keywords": "右双引号 double-quote-sans-right 其他",
+      "color": "#42dbff",
+      "mask": "00000000000000000000007f000000007f000074ff00000074ff0074ffff000074ffff00ffffff0000ffffff00ffffff0000ffffff00ffffff0000ffffff00000000000000000000"
+    },
+    {
+      "id": "double-quote-serif-left",
+      "name": "左引号",
+      "group": "其他",
+      "keywords": "左引号 double-quote-serif-left 其他",
+      "color": "#42dbff",
+      "mask": "000000000000000000017de80000017de8008eaf2900008eaf2900ea16000000ed160000ffffff0000ffffff00ffffff0000ffffff00ffffff0000ffffff00000000000000000000"
+    },
+    {
+      "id": "double-quote-serif-right",
+      "name": "右引号",
+      "group": "其他",
+      "keywords": "右引号 double-quote-serif-right 其他",
+      "color": "#42dbff",
+      "mask": "000000000000000000ffffff0000ffffff00ffffff0000ffffff00ffffff0000ffffff00001ee50000001ee5002bb57f00002fb57f00e475000000e4750000000000000000000000"
+    },
+    {
+      "id": "droplet",
+      "name": "水滴",
+      "group": "天气",
+      "keywords": "水滴 droplet 天气 气象 环境 水 湿度",
+      "color": "#ffbf40",
+      "mask": "0000008d890000000000006bffff5e000000001cf5ffffed12000000a3ffffffff89000000f5e9ffffffde000000fa17effffff3000000bd7e25bfffb600000019c2e6f5bc160000"
+    },
+    {
+      "id": "eject",
+      "name": "弹出",
+      "group": "其他",
+      "keywords": "弹出 eject 其他",
+      "color": "#42dbff",
+      "mask": "000000666600000000000038fafa380000000016e9ffffe916000005c7ffffffffc7050099ffffffffffff9900000000000000000000ffffffffffffffff00ffffffffffffffff00"
+    },
+    {
+      "id": "elevator",
+      "name": "电梯",
+      "group": "生活",
+      "keywords": "电梯 elevator 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "0000007f7f00000000000074ffff740000000074ffffffff7400000000000000000000000000000000000000000080ffffffff80000000008bffff8b0000000000008b8b00000000"
+    },
+    {
+      "id": "ellipses",
+      "name": "省略号",
+      "group": "其他",
+      "keywords": "省略号 ellipses 其他",
+      "color": "#42dbff",
+      "mask": "000000000000000000000000000000000000000000000000000000ffff00ffff00ffff00ffff00ffff00ffff00000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "envelope-closed",
+      "name": "未读邮件",
+      "group": "其他",
+      "keywords": "未读邮件 envelope-closed 其他",
+      "color": "#42dbff",
+      "mask": "000000000000000000ffffffffffffffff0040bfffffffffbf4000bf4040bfbf4040bf00ffffbf4040bfffff00ffffffffffffffff00ffffffffffffffff00000000000000000000"
+    },
+    {
+      "id": "envelope-open",
+      "name": "已读邮件",
+      "group": "其他",
+      "keywords": "已读邮件 envelope-open 其他",
+      "color": "#42dbff",
+      "mask": "000040bfbf4000000040c0f2807ff3c04000ff841000001088ff00ff00ffffffff00ff00ff3f40c0c0403fff00ffffc0383cbfffff00ffffffffffffffff00ffffffffffffffff00"
+    },
+    {
+      "id": "euro",
+      "name": "欧元",
+      "group": "数据",
+      "keywords": "欧元 euro 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "000031a9e8e68b0000002aed74212652000000a575000000000000ffffffffff6b00000000f20f000000000000ffffffffff0c000000001ce475161c7b0000000024a6e6ffc20000"
+    },
+    {
+      "id": "excerpt",
+      "name": "摘录",
+      "group": "其他",
+      "keywords": "摘录 excerpt 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffffffff0000000000000000000000ffffffffff00000000000000000000000000ffffffffffffffff00000000000000000000ff00ff00ff00000000000000000000000000"
+    },
+    {
+      "id": "expand-down",
+      "name": "向下展开",
+      "group": "方向",
+      "keywords": "向下展开 expand-down 方向 箭头",
+      "color": "#ffffff",
+      "mask": "ffffffffffffffff00000000000000000000000080ffff80000000000000808000000000000000000000000000000000000000000000ffffffffffffffff00ffffffffffffffff00"
+    },
+    {
+      "id": "expand-left",
+      "name": "向左展开",
+      "group": "方向",
+      "keywords": "向左展开 expand-left 方向 箭头",
+      "color": "#ffffff",
+      "mask": "ff0000000000ffff00ff0000000000ffff00ff0080000000ffff00ff00ff800000ffff00ff00ff800000ffff00ff0080000000ffff00ff0000000000ffff00ff0000000000ffff00"
+    },
+    {
+      "id": "expand-right",
+      "name": "向右展开",
+      "group": "方向",
+      "keywords": "向右展开 expand-right 方向 箭头",
+      "color": "#ffffff",
+      "mask": "ffff0000000000ff00ffff0000000000ff00ffff0000007f00ff00ffff00007fff00ff00ffff00007fff00ff00ffff0000007f00ff00ffff0000000000ff00ffff0000000000ff00"
+    },
+    {
+      "id": "expand-up",
+      "name": "向上展开",
+      "group": "方向",
+      "keywords": "向上展开 expand-up 方向 箭头",
+      "color": "#ffffff",
+      "mask": "ffffffffffffffff00ffffffffffffffff00000000000000000000000000000000000000000000808000000000000080ffff80000000000000000000000000ffffffffffffffff00"
+    },
+    {
+      "id": "external-link",
+      "name": "外链",
+      "group": "其他",
+      "keywords": "外链 external-link 其他",
+      "color": "#42dbff",
+      "mask": "ffff000080ffffff00ff00000000c5ffff00ff00000080ffc0ff00ff00007eff7f008b00ff0000808b00000000ff0000000000000000ff000000000000ff00ffffffffffffffff00"
+    },
+    {
+      "id": "eye",
+      "name": "眼睛",
+      "group": "其他",
+      "keywords": "眼睛 eye 其他",
+      "color": "#42dbff",
+      "mask": "000000000000000000000c89d8de890a000016d5b02929b6d01000c2ff18d62922ffb300bbff1bd2cd1effb40017d6b0272fb5cb1000000c8bdadb83080000000000000000000000"
+    },
+    {
+      "id": "eyedropper",
+      "name": "取色",
+      "group": "其他",
+      "keywords": "取色 eyedropper 其他",
+      "color": "#42dbff",
+      "mask": "00000dd53f96ff810000000078ffffffed0000003eeb79f9ff85000038e6370078fe320031dd300038ea77db00ef9c0036e73d000000ffff88df3500000000fffff12d0000000000"
+    },
+    {
+      "id": "file",
+      "name": "文件",
+      "group": "其他",
+      "keywords": "文件 file 其他",
+      "color": "#42dbff",
+      "mask": "ffffff007f00000000ffffff00ff74000000ffffff00ffff740000ffffff000000000000ffffffffffffff0000ffffffffffffff0000ffffffffffffff0000ffffffffffffff0000"
+    },
+    {
+      "id": "fire",
+      "name": "火焰",
+      "group": "天气",
+      "keywords": "火焰 fire 天气 气象 环境 水 湿度",
+      "color": "#ffbf40",
+      "mask": "000037000000000000000ee112000000000002a9ffa9000000000070ffffe30081050000edffff600cf6800000aaff9b02a9ffe0000014d90670fffff10000002c00ecffff9b0000"
+    },
+    {
+      "id": "flag",
+      "name": "旗帜",
+      "group": "其他",
+      "keywords": "旗帜 flag 其他",
+      "color": "#42dbff",
+      "mask": "ff00ffffff00000000ff00ffffffffff8000ff00ffffffff800000ff00ffffffff800000ff000000ffffff8000ff0000000000000000ff0000000000000000ff0000000000000000"
+    },
+    {
+      "id": "flash",
+      "name": "闪光",
+      "group": "天气",
+      "keywords": "闪光 flash 天气 气象 环境 水 湿度",
+      "color": "#ffbf40",
+      "mask": "000000c0c000000000000040ff40000000000000c0ffffc00000000000002aff400000000000007ec0000000000000daffff80000000000081ff8b0000000000002b8b0000000000"
+    },
+    {
+      "id": "folder",
+      "name": "文件夹",
+      "group": "其他",
+      "keywords": "文件夹 folder 其他",
+      "color": "#42dbff",
+      "mask": "ffffff000000000000ffffffffffffffff00000000000000000000ffffffffffffffff00ffffffffffffffff00ffffffffffffffff00ffffffffffffffff00e6ffffffffffffe600"
+    },
+    {
+      "id": "fork",
+      "name": "分支",
+      "group": "其他",
+      "keywords": "分支 fork 其他",
+      "color": "#42dbff",
+      "mask": "86ff820088ff820000edfff100effff1000076ff850076ff85000000ff00001af800000000ffffffff8200000094ff7b000000000000f0ffed0000000000008aff82000000000000"
+    },
+    {
+      "id": "fullscreen-enter",
+      "name": "全屏",
+      "group": "其他",
+      "keywords": "全屏 fullscreen-enter 其他",
+      "color": "#42dbff",
+      "mask": "ffffff800000000000ffffc4000000000000ffc0ff7a00000000007f008b80000000000000000000807f007f000000000080ffb8ff000000000000c5ffff00000000007fffffff00"
+    },
+    {
+      "id": "fullscreen-exit",
+      "name": "退出全屏",
+      "group": "其他",
+      "keywords": "退出全屏 fullscreen-exit 其他",
+      "color": "#42dbff",
+      "mask": "807f007f000000000080ffb8ff000000000000c5ffff00000000007fffffff000000000000000000ffffff800000000000ffffc4000000000000ffc0ff7a00000000007f008b8000"
+    },
+    {
+      "id": "globe",
+      "name": "地球",
+      "group": "其他",
+      "keywords": "地球 globe 其他",
+      "color": "#42dbff",
+      "mask": "0018b4ececb115000017e7ba024bffe21000a2d7320000a7719700e57d000013f3f7e100e42a00006fffffe2009ffb68000036c89b0017e9eb0c0364de1300001ab6eeecb0170000"
+    },
+    {
+      "id": "graph",
+      "name": "折线图",
+      "group": "数据",
+      "keywords": "折线图 graph 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "000000000000748300000000000074ff8000000080807eff800000007fffffff8000000074ff7f808000000000808000000000000000000000000000000000ffffffffffffffff00"
+    },
+    {
+      "id": "grid-four-up",
+      "name": "四列网格",
+      "group": "数据",
+      "keywords": "四列网格 grid-four-up 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "ff00ff00ff00ff0000000000000000000000ff00ff00ff00ff0000000000000000000000ff00ff00ff00ff0000000000000000000000ff00ff00ff00ff0000000000000000000000"
+    },
+    {
+      "id": "grid-three-up",
+      "name": "三列网格",
+      "group": "数据",
+      "keywords": "三列网格 grid-three-up 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "ffff00ffff00ffff00ffff00ffff00ffff00000000000000000000ffff00ffff00ffff00ffff00ffff00ffff00000000000000000000ffff00ffff00ffff00ffff00ffff00ffff00"
+    },
+    {
+      "id": "grid-two-up",
+      "name": "两列网格",
+      "group": "数据",
+      "keywords": "两列网格 grid-two-up 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "ffffff0000ffffff00ffffff0000ffffff00ffffff0000ffffff00000000000000000000000000000000000000ffffff0000ffffff00ffffff0000ffffff00ffffff0000ffffff00"
+    },
+    {
+      "id": "hard-drive",
+      "name": "硬盘",
+      "group": "设备",
+      "keywords": "硬盘 hard-drive 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "fefffffffffffe0000ffffffffffffff0000ffffffffffffff0000e6ffffffffffe60000000000000000000000ffffffffffffff0000ffffffffff64ff0000fefffffffffffe0000"
+    },
+    {
+      "id": "header",
+      "name": "标题",
+      "group": "其他",
+      "keywords": "标题 header 其他",
+      "color": "#42dbff",
+      "mask": "ffffff00ffffff00001aff18001aff18000000ff000000ff00000000ffffffffff00000000ff000000ff0000001aff18001aff180000ffffff00ffffff0000000000000000000000"
+    },
+    {
+      "id": "headphones",
+      "name": "耳机",
+      "group": "设备",
+      "keywords": "耳机 headphones 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "00017de8e87b000000008eaf2929b582000000ed16000022e4000000ff00000000ff0000e8ff00000000ffe800ffff00000000ffff00f8f800000000f8f800000000000000000000"
+    },
+    {
+      "id": "heart",
+      "name": "心形",
+      "group": "生活",
+      "keywords": "心形 heart 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "0000000000000000004dbebe4b4ed7d64c00e1ffffdee8ffffe000e1ffffffffffffdf0059ffffffffffff5400005bfdfffffd5b000000004ffbfb4f0000000000004b4700000000"
+    },
+    {
+      "id": "home",
+      "name": "房屋",
+      "group": "生活",
+      "keywords": "房屋 home 生活 家庭 日常 家 住宅",
+      "color": "#55ef90",
+      "mask": "0000099f9f090000000029d6ffffd62900005af6fffffffff65a0000ffffffffffff000000ffffffffffff000000ffff0000ffff000000ffff0000ffff0000000000000000000000"
+    },
+    {
+      "id": "image",
+      "name": "图片",
+      "group": "影音",
+      "keywords": "图片 image 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "ffffffffffffffff00ff000000000000ff00ff000000000000ff00ff808000007f7fff00ffffff7f0080ffff00ffffffff7f0080ff00ffffffffff7f00ff00ffffffffffffffff00"
+    },
+    {
+      "id": "inbox",
+      "name": "收件箱",
+      "group": "其他",
+      "keywords": "收件箱 inbox 其他",
+      "color": "#42dbff",
+      "mask": "fefffffffffffffd00ffffffffffffffff00ff000000000000ff00ff000000000000ff00ff000000000000ff00ffff80000080ffff00ffffffffffffffff00fffffffffffffff800"
+    },
+    {
+      "id": "infinity",
+      "name": "无限",
+      "group": "其他",
+      "keywords": "无限 infinity 其他",
+      "color": "#42dbff",
+      "mask": "0000000000000000000000000000000000003fdbf75255f7da3a00ea273be8e9372ee300e6253ee8e8372ee2003fdcc63d40c9d83800000000000000000000000000000000000000"
+    },
+    {
+      "id": "info",
+      "name": "信息",
+      "group": "其他",
+      "keywords": "信息 info 其他",
+      "color": "#42dbff",
+      "mask": "00000000d4ce00000000000000d3ce0000000000298028000000000000d6b2d00000000000000034d300000000000000b76100000000000000f338780000000000008aff82000000"
+    },
+    {
+      "id": "italic",
+      "name": "斜体",
+      "group": "其他",
+      "keywords": "斜体 italic 其他",
+      "color": "#42dbff",
+      "mask": "0000ffffffffff00000000008bff9a000000000005ebff3b000000000057ffda000000000000bdff6f00000000001ffff80f00000000008dffa10000000000ffffffffff00000000"
+    },
+    {
+      "id": "justify-center",
+      "name": "居中排版",
+      "group": "其他",
+      "keywords": "居中排版 justify-center 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffffffffff00000000000000000000ffffffffffffffff00000000000000000000ffffffffffffffff0000000000000000000000ffffffffffff0000000000000000000000"
+    },
+    {
+      "id": "justify-left",
+      "name": "靠左排版",
+      "group": "其他",
+      "keywords": "靠左排版 justify-left 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffffffffff00000000000000000000ffffffffffffffff00000000000000000000ffffffffffffffff00000000000000000000ffffffffffff000000000000000000000000"
+    },
+    {
+      "id": "justify-right",
+      "name": "靠右排版",
+      "group": "其他",
+      "keywords": "靠右排版 justify-right 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffffffffff00000000000000000000ffffffffffffffff00000000000000000000ffffffffffffffff000000000000000000000000ffffffffffff00000000000000000000"
+    },
+    {
+      "id": "key",
+      "name": "钥匙",
+      "group": "生活",
+      "keywords": "钥匙 key 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "0000001db3f0b01700000000c1ff2a2fb300000000faff2c31f000000071ffffffffb7000076fffffff8ad17007cffffffff00000000ffffff000000000000ffffff000000000000"
+    },
+    {
+      "id": "laptop",
+      "name": "笔记本电脑",
+      "group": "设备",
+      "keywords": "笔记本电脑 laptop 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "00000000000000000000f1ffffffffe8000000ff00000000ff000000ff00000000ff000000ff00000000ff0000ffffff0000ffffff00e6ffffffffffffe600000000000000000000"
+    },
+    {
+      "id": "layers",
+      "name": "图层",
+      "group": "其他",
+      "keywords": "图层 layers 其他",
+      "color": "#42dbff",
+      "mask": "ffffffff0000000000ffffffff0000000000ffffffff00ff000000ffffffff00ff0000000000000000ff00ff000000ffffffff00ff0000000000000000ff0000000000ffffffff00"
+    },
+    {
+      "id": "lightbulb",
+      "name": "灯泡",
+      "group": "设备",
+      "keywords": "灯泡 lightbulb 设备 智能家居 硬件 照明 电灯",
+      "color": "#42dbff",
+      "mask": "0000219ddf00000000059bf89d426a000000077a429df792000000059bf79c426a0000000779429df68d0000000000d4ffe40100000000000000000000000000006eff5a00000000"
+    },
+    {
+      "id": "link-broken",
+      "name": "断开链接",
+      "group": "其他",
+      "keywords": "断开链接 link-broken 其他",
+      "color": "#42dbff",
+      "mask": "0000ff0051d9ec510000ffff0ee02229e00000000000000028e0000069c6000024e45a005ce4220003e2690000e52400000025000000e42723d406ffff000057fcf75c00ff000000"
+    },
+    {
+      "id": "link-intact",
+      "name": "链接",
+      "group": "其他",
+      "keywords": "链接 link-intact 其他",
+      "color": "#42dbff",
+      "mask": "000000004cd9ec50000000000045222ae00000003cab9e0427df000069e34a712be45a005be322704de4690000e4240084a93a000000e4271e38000000000056fcf7580000000000"
+    },
+    {
+      "id": "list-rich",
+      "name": "图文列表",
+      "group": "其他",
+      "keywords": "图文列表 list-rich 其他",
+      "color": "#42dbff",
+      "mask": "ffffff00ffffffff00ffffff000000000000ffffff00ffffff0000000000000000000000ffffff00ffffffff00ffffff000000000000ffffff00ffffff0000000000000000000000"
+    },
+    {
+      "id": "list",
+      "name": "列表",
+      "group": "其他",
+      "keywords": "列表 list 其他",
+      "color": "#42dbff",
+      "mask": "9800ffffffffffff000000000000000000009800ffffffffffff000000000000000000009800ffffffffffff000000000000000000009800ffffffffffff00000000000000000000"
+    },
+    {
+      "id": "location",
+      "name": "定位",
+      "group": "生活",
+      "keywords": "定位 location 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "0000000000004080000000000040bfff4000000040bfffffc0000040bfffffffff4000002880d5ffffc0000000000000d5ff4000000000000080c0000000000000002a4000000000"
+    },
+    {
+      "id": "lock-locked",
+      "name": "上锁",
+      "group": "设备",
+      "keywords": "上锁 lock-locked 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "00004fd7d64a0000000000e8272edd0000000000ff0000ff00000000ffffffffffff000000ffffffffffff000000ffffffffffff000000ffffffffffff0000000000000000000000"
+    },
+    {
+      "id": "lock-unlocked",
+      "name": "解锁",
+      "group": "设备",
+      "keywords": "解锁 lock-unlocked 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "00004fd7d64a0000000000e8272edd0000000000000000ff0000000000000000ff00000000ffffffffffff000000ffffffffffff000000ffffffffffff000000ffffffffffff0000"
+    },
+    {
+      "id": "loop-circular",
+      "name": "循环",
+      "group": "方向",
+      "keywords": "循环 loop-circular 方向 箭头",
+      "color": "#ffffff",
+      "mask": "00000000000000000000017de80000000000008eaf29000aac0a0000ed160000a0ffa000a0ffa000001ee500000aac0a002fb57f000000000000e475000000000000000000000000"
+    },
+    {
+      "id": "loop-square",
+      "name": "方形循环",
+      "group": "方向",
+      "keywords": "方形循环 loop-square 方向 箭头",
+      "color": "#ffffff",
+      "mask": "00ffffffffffff000000ff00000000ff0000002600000000ff00001df11d0000b3ffb300b3ffb300001df11d0000ff0000000026000000ff00000000ff000000ffffffffffff0000"
+    },
+    {
+      "id": "loop",
+      "name": "重复",
+      "group": "方向",
+      "keywords": "重复 loop 方向 箭头",
+      "color": "#ffffff",
+      "mask": "0000000000009f0900d2ffffffffffffa900ff0000000000a50900000000000000000000099f0000000000ff00aaffffffffffffce0009a500000000000000000000000000000000"
+    },
+    {
+      "id": "magnifying-glass",
+      "name": "放大镜",
+      "group": "其他",
+      "keywords": "放大镜 magnifying-glass 其他",
+      "color": "#42dbff",
+      "mask": "0055cef6cc4c0000004de14d0f4fe53f0000cc3b00000047bf0000f5040000000df20000c53e0000003dc9000047e24b071bd3dc1c000052cff3b5d8ffd50000000000001cded600"
+    },
+    {
+      "id": "map-marker",
+      "name": "地图标记",
+      "group": "生活",
+      "keywords": "地图标记 map-marker 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "00017de8e87b000000008eaf2929b582000000ea16000022e4000000e81c00001ee60000009eb0272fb5960000001ef3ffffed180000000057ffff440000000000007d6400000000"
+    },
+    {
+      "id": "map",
+      "name": "地图",
+      "group": "生活",
+      "keywords": "地图 map 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "ffffffffffffffff00ff000000000000ff00ff0086ff820000ff00ff00f064eb0000ff00ff00a0ffa00000ff00ff001bbd1ce0ffff00ff000000000000ff00ffffffffffffffff00"
+    },
+    {
+      "id": "media-pause",
+      "name": "暂停",
+      "group": "影音",
+      "keywords": "暂停 media-pause 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "00000000000000000000ffff0000ffff000000ffff0000ffff000000ffff0000ffff000000ffff0000ffff000000ffff0000ffff000000ffff0000ffff0000000000000000000000"
+    },
+    {
+      "id": "media-play",
+      "name": "播放",
+      "group": "影音",
+      "keywords": "播放 media-play 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "00000000000000000000c33c00000000000000ffffc33c0000000000ffffffffc33c000000ffffffffc33c000000ffffc33c0000000000c33c000000000000000000000000000000"
+    },
+    {
+      "id": "media-record",
+      "name": "录制",
+      "group": "影音",
+      "keywords": "录制 media-record 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "000000000000000000000180e7e77d0100000085ffffffff85000000e8ffffffffe8000000e8ffffffffe800000085ffffffff85000000017de7e776010000000000000000000000"
+    },
+    {
+      "id": "media-skip-backward",
+      "name": "上一曲",
+      "group": "影音",
+      "keywords": "上一曲 media-skip-backward 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "0000000000000000000000099f0000099f000029d6ff0029d6ff005af6ffff5af6ffff005ef7ffff69f7ffff000029d6ff0029d6ff00000009a5000009a500000000000000000000"
+    },
+    {
+      "id": "media-skip-forward",
+      "name": "下一曲",
+      "group": "影音",
+      "keywords": "下一曲 media-skip-forward 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "0000000000000000009f0900009f09000000ffd62900ffd6290000fffff65afffff65a00fffff660fffff66000ffd62900ffd6290000a5090000a509000000000000000000000000"
+    },
+    {
+      "id": "media-step-backward",
+      "name": "快退",
+      "group": "影音",
+      "keywords": "快退 media-step-backward 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "000000000000000000ffff00000020b30000ffff000780f7ff0000ffff47dfffffff0000ffff4cdfffffff0000ffff000780f7ff0000ffff00000020b80000000000000000000000"
+    },
+    {
+      "id": "media-step-forward",
+      "name": "快进",
+      "group": "影音",
+      "keywords": "快进 media-step-forward 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "000000000000000000b320000000ffff0000fff7800700ffff0000ffffffdf47ffff0000ffffffdf4cffff0000fff7800700ffff0000b820000000ffff0000000000000000000000"
+    },
+    {
+      "id": "media-stop",
+      "name": "停止",
+      "group": "影音",
+      "keywords": "停止 media-stop 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "00000000000000000000ffffffffffff000000ffffffffffff000000ffffffffffff000000ffffffffffff000000ffffffffffff000000ffffffffffff0000000000000000000000"
+    },
+    {
+      "id": "medical-cross",
+      "name": "医疗",
+      "group": "生活",
+      "keywords": "医疗 medical-cross 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "0000ffffffff0000000000ffffffff000000ffffffffffffffff00ffffffffffffffff00ffffffffffffffff00ffffffffffffffff000000ffffffff0000000000ffffffff000000"
+    },
+    {
+      "id": "menu",
+      "name": "菜单",
+      "group": "其他",
+      "keywords": "菜单 menu 其他",
+      "color": "#42dbff",
+      "mask": "000000000000000000ffffffffffffffff00000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000ffffffffffffffff00"
+    },
+    {
+      "id": "microphone",
+      "name": "麦克风",
+      "group": "设备",
+      "keywords": "麦克风 microphone 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "000000d3d700000000000000ffff0000000000d400ffff00d0000000e91ac0bb20e40000008eb0272fb586000000067ef3f076050000000000817f000000000000d8ffffce000000"
+    },
+    {
+      "id": "minus",
+      "name": "减号",
+      "group": "其他",
+      "keywords": "减号 minus 其他",
+      "color": "#42dbff",
+      "mask": "000000000000000000000000000000000000000000000000000000ffffffffffffffff00ffffffffffffffff00000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "monitor",
+      "name": "显示器",
+      "group": "设备",
+      "keywords": "显示器 monitor 设备 智能家居 硬件 屏幕 电脑",
+      "color": "#42dbff",
+      "mask": "efffffffffffffe800ff000000000000ff00ff000000000000ff00ff000000000000ff00ff000000000000ff00f8fffffffffffff800000000ffff0000000000d4ffffffffce0000"
+    },
+    {
+      "id": "moon",
+      "name": "月亮",
+      "group": "天气",
+      "keywords": "月亮 moon 天气 气象 环境 水 湿度",
+      "color": "#ffbf40",
+      "mask": "0053790000000000003bfb8e000000000000c5ffc5000000000000f3ffff4e0000000000d8fffff452000000007fffffffffe9c45e0004c1ffffffffbf0500000376aea662050000"
+    },
+    {
+      "id": "move",
+      "name": "移动",
+      "group": "方向",
+      "keywords": "移动 move 方向 箭头",
+      "color": "#ffffff",
+      "mask": "00001bc11b0000000000005fff5f00000000206000ff005e1b0000c0ffffffffffbf00001f6500ff00651f0000000060ff600000000000001fc91f00000000000000000000000000"
+    },
+    {
+      "id": "musical-note",
+      "name": "音符",
+      "group": "影音",
+      "keywords": "音符 musical-note 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "0000569fc0dbfeff000000ffffffffffff000000ff523a0a00ff000000ff00000000ff000000ff000086ffff0086ffff0000f4fff800f2fff800008aff82008aff82000000000000"
+    },
+    {
+      "id": "paperclip",
+      "name": "回形针",
+      "group": "其他",
+      "keywords": "回形针 paperclip 其他",
+      "color": "#42dbff",
+      "mask": "0000005bd6d94c000000006ae5252ddf0000006ae3220028e0000051e0728524e4550000d445e95cde51000000f01fdbd6696d000000a38b0d37eb6f00000013a2f0cc5400000000"
+    },
+    {
+      "id": "pencil",
+      "name": "铅笔",
+      "group": "其他",
+      "keywords": "铅笔 pencil 其他",
+      "color": "#42dbff",
+      "mask": "000000000080800000000000000080ff8000000000808000808000000080ffff800000000080ffffff8000000080ffffff8000000000ffffff800000000000ffff80000000000000"
+    },
+    {
+      "id": "people",
+      "name": "人群",
+      "group": "生活",
+      "keywords": "人群 people 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "000000005ae8670000006de66774ffe4000000edffe417ffe7000000eaffe706dd670000006de76600064e7200744e1051723bfffc00fcfffffffc02ffff00ffffffffff00000000"
+    },
+    {
+      "id": "person",
+      "name": "人物",
+      "group": "生活",
+      "keywords": "人物 person 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "00002ed5d42b0000000000cdffffc40000000000f8fffff40000000000cbffffc600000000002fd7ce2a00000054df85161d88dd4e00e4ffffffffffffdb00ffffffffffffffff00"
+    },
+    {
+      "id": "phone",
+      "name": "手机",
+      "group": "设备",
+      "keywords": "手机 phone 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "00fffffffffe00000001ff000000ff00000001ff000000ff00000001ff000000ff00000001ff000000ff00000001ff000000ff00000000ffffb2ffff00000000ffffb2fffe000000"
+    },
+    {
+      "id": "pie-chart",
+      "name": "饼图",
+      "group": "数据",
+      "keywords": "饼图 pie-chart 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "0052cefb00000000000078ffff00ca3f000021137aff00fffd4200b3d71a7e00ffffc500f0ffe2121efffff100bdff791ddfffffc20025641ddfffffff4500000048cafad2500000"
+    },
+    {
+      "id": "pin",
+      "name": "图钉",
+      "group": "其他",
+      "keywords": "图钉 pin 其他",
+      "color": "#42dbff",
+      "mask": "02e6ffffffe00000000000ffffff000000000000ffffff00000000d2ffffffffffce0000000000ff0000000000000000ff0000000000000000ff0000000000000000800000000000"
+    },
+    {
+      "id": "play-circle",
+      "name": "圆形播放",
+      "group": "影音",
+      "keywords": "圆形播放 play-circle 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "0018b4ececb115000018e7ffffffffe21200a4ffff55ebffff9900e5ffff0015abffe200e5ffff0015abffe400a0ffff55ebffff9d0015e9ffffffffe31300001ab6eeecb0170000"
+    },
+    {
+      "id": "plus",
+      "name": "加号",
+      "group": "其他",
+      "keywords": "加号 plus 其他",
+      "color": "#42dbff",
+      "mask": "000000ffff00000000000000ffff00000000000000ffff00000000ffffffffffffffff00ffffffffffffffff00000000ffff00000000000000ffff00000000000000ffff00000000"
+    },
+    {
+      "id": "power-standby",
+      "name": "电源",
+      "group": "设备",
+      "keywords": "电源 power-standby 设备 智能家居 硬件 开关",
+      "color": "#42dbff",
+      "mask": "000000ff0000000000004502ff024500000058da17ff18de520000d53700ff003bc90000f70b0000000df20000c53f00000043c200004ce2490f50e7450000005dd1fbd250000000"
+    },
+    {
+      "id": "print",
+      "name": "打印机",
+      "group": "设备",
+      "keywords": "打印机 print 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "0000ffffffff0000000000ffffffff000000000000000000000000ffffffffffffffff00ff000000000000ff00ff00ffffffff00ff000000ffffffff0000000000ffffffff000000"
+    },
+    {
+      "id": "project",
+      "name": "项目",
+      "group": "其他",
+      "keywords": "项目 project 其他",
+      "color": "#42dbff",
+      "mask": "ff000000000000ff00ff00ffff000000ff00ff000000000000ff00ff0000ffff0000ff00ff000000000000ff00ff000000ffff00ff00ff000000000000ff00000000000000000000"
+    },
+    {
+      "id": "pulse",
+      "name": "脉搏",
+      "group": "生活",
+      "keywords": "脉搏 pulse 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "000000000000000000000039b60000000000000088f90a74000000403bd9d27bff574000c0f3db5cfacfc0c00000908b11f719000000003d3c007800000000000202000500000000"
+    },
+    {
+      "id": "puzzle-piece",
+      "name": "拼图",
+      "group": "其他",
+      "keywords": "拼图 puzzle-piece 其他",
+      "color": "#42dbff",
+      "mask": "0000d7d100000000000000d0c70000000000ffffffffffff000000ffffffffffff000000ffffffffffffe3d200ffffffffffffe3d200ffff272dffff000000ffff3331ffff000000"
+    },
+    {
+      "id": "question-mark",
+      "name": "问号",
+      "group": "其他",
+      "keywords": "问号 question-mark 其他",
+      "color": "#42dbff",
+      "mask": "00002cc3f6c44600000000d4320038da000000000000001edf0000000000001ac480000000000000ba8202000000000003f90100000000000000000000000000000008f800000000"
+    },
+    {
+      "id": "rain",
+      "name": "下雨",
+      "group": "天气",
+      "keywords": "下雨 rain 天气 气象 环境 水 湿度",
+      "color": "#ffbf40",
+      "mask": "000028b6efb01a00000000ccffffffb600004fd7fffffffff80000e4ffffffffffff8e00e4ff74007dffffed002d0407d4090c88710000d400fc00d600000000f300f300f0000000"
+    },
+    {
+      "id": "random",
+      "name": "随机",
+      "group": "其他",
+      "keywords": "随机 random 其他",
+      "color": "#42dbff",
+      "mask": "0000000000009f0900ffd0050052ffffa9000090a527e624a509000003bcf157000000000003bcf168000000000090ae18da4a9f0900ffb0090023f9ffaa00000000000000a50900"
+    },
+    {
+      "id": "reload",
+      "name": "刷新",
+      "group": "其他",
+      "keywords": "刷新 reload 其他",
+      "color": "#42dbff",
+      "mask": "0018b4ecf0b415790018e682161d89edff00a36f00000072ffff00e71200000000000000e61000000000000000a0760000000000000015e883161c84840000001ab5eed882190000"
+    },
+    {
+      "id": "resize-both",
+      "name": "缩放",
+      "group": "方向",
+      "keywords": "缩放 resize-both 方向 箭头",
+      "color": "#ffffff",
+      "mask": "0000000088ffffff000000000000a7ffff00000000002dd786ff000000002dd82d00790077002dd82d00000000ff85d72d0000000000ffffa6000000000000ffffff860000000000"
+    },
+    {
+      "id": "resize-height",
+      "name": "改变高度",
+      "group": "方向",
+      "keywords": "改变高度 resize-height 方向 箭头",
+      "color": "#ffffff",
+      "mask": "00000eb30e000000000003beffbe030000000095ffffff95000000000000ff0000000000000000ff00000000000095ffffff950000000003beffbe0300000000000ebd0e00000000"
+    },
+    {
+      "id": "resize-width",
+      "name": "改变宽度",
+      "group": "方向",
+      "keywords": "改变宽度 resize-width 方向 箭头",
+      "color": "#ffffff",
+      "mask": "0000000000000000000003970000970300000ec0ff0000ffc00e00b2ffffffffffffb2000ec0ff0000ffc00e0000039e00009e030000000000000000000000000000000000000000"
+    },
+    {
+      "id": "rss-alt",
+      "name": "订阅源",
+      "group": "其他",
+      "keywords": "订阅源 rss-alt 其他",
+      "color": "#42dbff",
+      "mask": "ecc0731b0000000000fffffffea70a000000002294f9ffc5050000ffbb4e2de6ff890000ffffff7a3dfffa1900186cf4ff41a5ff7500d6496fffb440ffbd00ffdd19ffea10ffea00"
+    },
+    {
+      "id": "rss",
+      "name": "订阅",
+      "group": "其他",
+      "keywords": "订阅 rss 其他",
+      "color": "#42dbff",
+      "mask": "00ecbb86140000000000002294e64f00000000ffbc512de659000000144ee87d3df5140000e8791cef46a57d000029b58265b840cb00d2ce22e41cec11f000d3ce00000000000000"
+    },
+    {
+      "id": "script",
+      "name": "脚本",
+      "group": "其他",
+      "keywords": "脚本 script 其他",
+      "color": "#42dbff",
+      "mask": "0000d4ffffffffce000000ff32ffffffff000000ff00ffffffff000000ff0000000000000000ffffffffff0000ff00ffffffffff0000ff32ffffffffff0000d3ffffffffffce0000"
+    },
+    {
+      "id": "share-boxed",
+      "name": "分享框",
+      "group": "其他",
+      "keywords": "分享框 share-boxed 其他",
+      "color": "#42dbff",
+      "mask": "d3ffff000000800000ff000020acecff8000ff0015eeffffff8000ff005d0b0000800000ff0006000000000000ff00000000ff000000d3ffffffffd1000000000000000000000000"
+    },
+    {
+      "id": "share",
+      "name": "分享",
+      "group": "其他",
+      "keywords": "分享 share 其他",
+      "color": "#42dbff",
+      "mask": "00000000008b0000000000000000ffa002000025b4f6ffffffa90021e9fffffffffe4e00a7c34f1400ff610000a50400000074000000330000000000000000000000000000000000"
+    },
+    {
+      "id": "shield",
+      "name": "盾牌",
+      "group": "生活",
+      "keywords": "盾牌 shield 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "000d70dcdb6f0d00008eefa234fffff58a00f22f0000fffffff000c9550000ffffffc70071bc0000ffffff6a000bea4b00ffffe608000052ea30ffff4f0000000051d4d14e000000"
+    },
+    {
+      "id": "signal",
+      "name": "信号",
+      "group": "设备",
+      "keywords": "信号 signal 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "000000000000ff000000000000ff00ff000000000000ff00ff00000000ff00ff00ff00000000ff00ff00ff0000ff00ff00ff00ff0000ff00ff00ff00ff0000ff00ff00ff00ff0000"
+    },
+    {
+      "id": "signpost",
+      "name": "路标",
+      "group": "其他",
+      "keywords": "路标 signpost 其他",
+      "color": "#42dbff",
+      "mask": "000000ff000000000080ffffff000000000080ffffffffff800000000000ffffff800000000000ff0000000000000000ff0000000000000000ff0000000000000000ff0000000000"
+    },
+    {
+      "id": "sort-ascending",
+      "name": "升序",
+      "group": "其他",
+      "keywords": "升序 sort-ascending 其他",
+      "color": "#42dbff",
+      "mask": "0000ff00ffff0000000000ff0000000000000000ff00ffffff00000000ff0000000000000000ff00ffffffff000000ff00000000000064f9fff964000000000038cd380000000000"
+    },
+    {
+      "id": "sort-descending",
+      "name": "降序",
+      "group": "其他",
+      "keywords": "降序 sort-descending 其他",
+      "color": "#42dbff",
+      "mask": "0000ff00ffffffff000000ff0000000000000000ff00ffffff00000000ff0000000000000000ff00ffff0000000000ff00000000000064f9fff964000000000038cd380000000000"
+    },
+    {
+      "id": "spreadsheet",
+      "name": "电子表格",
+      "group": "数据",
+      "keywords": "电子表格 spreadsheet 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "d3ffffffffffffd100ff00ff00000000ff00ffffffffffffffff00ff00ff00000000ff00ffffffffffffffff00ff00ff00000000ff00d3ffffffffffffd100000000000000000000"
+    },
+    {
+      "id": "star",
+      "name": "星星",
+      "group": "其他",
+      "keywords": "星星 star 其他",
+      "color": "#42dbff",
+      "mask": "0000002a2a000000000000007f7f00000000000000d5d50000000064f9fffffffff964000038e6ffffe63800000000aaffffaa0000000009f06464f0090000003c390000393b0000"
+    },
+    {
+      "id": "sun",
+      "name": "太阳",
+      "group": "天气",
+      "keywords": "太阳 sun 天气 气象 环境 水 湿度 晴天 光伏 太阳能",
+      "color": "#ffbf40",
+      "mask": "0000004c4c0000000000980000000098000000004fd7d64a0000004c00e5ffffdd004c004c00e1ffffde004c0000004fd9d14a0000000098000000009800000000004c4c00000000"
+    },
+    {
+      "id": "tablet",
+      "name": "平板",
+      "group": "设备",
+      "keywords": "平板 tablet 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "fcfffffffffffc0000ff0000000000ff0000ff0000000000ff0000ff0000000000ff0000ff0000000000ff0000ff0000000000ff0000ffffffb2ffffff0000fdffffb2fffffc0000"
+    },
+    {
+      "id": "tag",
+      "name": "标签",
+      "group": "其他",
+      "keywords": "标签 tag 其他",
+      "color": "#42dbff",
+      "mask": "ffffff7f0000000000ff2a2fff7b00000000ff2c31ffff7900000080ffffffffff740000008bffffffffff740000008bffffffff80000000008bffff8b0000000000008b8b000000"
+    },
+    {
+      "id": "tags",
+      "name": "多标签",
+      "group": "其他",
+      "keywords": "多标签 tags 其他",
+      "color": "#42dbff",
+      "mask": "000000000000000000ffff7f2bee74000000ff64ff802ded7a00007fffffff7f2bee74000085ffff8027ee7b000000838000757a0000000000000000000000000000000000000000"
+    },
+    {
+      "id": "target",
+      "name": "靶心",
+      "group": "其他",
+      "keywords": "靶心 target 其他",
+      "color": "#42dbff",
+      "mask": "0018b4ececb115000018e682181884e21100a2714fd7d6497a9b00e611e8272fdd19e300e417e12931de19e3009f764ed9d1497d9b0015e884161d8ae21000001ab6eeebb0150000"
+    },
+    {
+      "id": "task",
+      "name": "任务",
+      "group": "其他",
+      "keywords": "任务 task 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffea2d7f8000ff000000007bff8000ff007f7f74ff800000ff0080ffff80200000ff0000808000e00000ff0000000000ff0000ffffffffffffff0000000000000000000000"
+    },
+    {
+      "id": "terminal",
+      "name": "终端",
+      "group": "设备",
+      "keywords": "终端 terminal 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "fff0ffffffffffff00f418bcffffffffff00ff8610f6ffffffff00f419bdff000000ff00fff1ffffffffffff00ffffffffffffffff00ffffffffffffffff00ffffffffffffffff00"
+    },
+    {
+      "id": "text",
+      "name": "文本",
+      "group": "其他",
+      "keywords": "文本 text 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffffffffff00ab0000ffff0000af00000000ffff00000000000000ffff00000000000000ffff00000000000000ffff0000000000001affff180000000000ffffffff000000"
+    },
+    {
+      "id": "thumb-down",
+      "name": "点踩",
+      "group": "其他",
+      "keywords": "点踩 thumb-down 其他",
+      "color": "#42dbff",
+      "mask": "ff00fffffff8100000ff00ffffffff5d0000ff00ffffffffae0000ff00ffffffffdb0000000030fe9d00000000000000a3b40000000000000024e000000000000000000000000000"
+    },
+    {
+      "id": "thumb-up",
+      "name": "点赞",
+      "group": "其他",
+      "keywords": "点赞 thumb-up 其他",
+      "color": "#42dbff",
+      "mask": "00000021e100000000000000a3bc00000000000030ff9d00000000ff00ffffffffdb0000ff01ffffffffaf0000ff00ffffffff600000ff00fffffff80c0000000000000000000000"
+    },
+    {
+      "id": "timer",
+      "name": "计时器",
+      "group": "生活",
+      "keywords": "计时器 timer 生活 家庭 日常",
+      "color": "#55ef90",
+      "mask": "0000ffffff000000000041cbff920020000049df4d071768190000ce3b0021b92f980000f30700ba3409f40000c53e00000045c2000047e2490f50e74100000050cff6cd4a000000"
+    },
+    {
+      "id": "transfer",
+      "name": "传输",
+      "group": "数据",
+      "keywords": "传输 transfer 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "0000000000009f0900ffffffffffffffaa00000000000000a50900000000000000000000099f00000000000000aaffffffffffffff0009a500000000000000000000000000000000"
+    },
+    {
+      "id": "trash",
+      "name": "垃圾桶",
+      "group": "其他",
+      "keywords": "垃圾桶 trash 其他",
+      "color": "#42dbff",
+      "mask": "0000d4ffce00000000d2ffffffffffce000000000000000000000000ff00ff00ff00000000ff00ff00ff00000000ff00ff00ff00000000ff32ff32ff00000000fffffffffe000000"
+    },
+    {
+      "id": "underline",
+      "name": "下划线",
+      "group": "其他",
+      "keywords": "下划线 underline 其他",
+      "color": "#42dbff",
+      "mask": "00ffff0000ff00000000ffff0000ff00000000ffff0000ff00000000ffff0000ff00000000dcff2c31de000000003dc0f9d14a000000000000000000000000ffffffffffffff0000"
+    },
+    {
+      "id": "vertical-align-bottom",
+      "name": "底部对齐",
+      "group": "其他",
+      "keywords": "底部对齐 vertical-align-bottom 其他",
+      "color": "#42dbff",
+      "mask": "ffff00000000ffff00ffff00000000ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00000000000000000000ffffffffffffffff00000000000000000000"
+    },
+    {
+      "id": "vertical-align-center",
+      "name": "中间对齐",
+      "group": "其他",
+      "keywords": "中间对齐 vertical-align-center 其他",
+      "color": "#42dbff",
+      "mask": "ffff00000000ffff00ffff00ffff00ffff00000000000000000000ffffffffffffffff00000000000000000000ffff00ffff00ffff00ffff00000000ffff00000000000000000000"
+    },
+    {
+      "id": "vertical-align-top",
+      "name": "顶部对齐",
+      "group": "其他",
+      "keywords": "顶部对齐 vertical-align-top 其他",
+      "color": "#42dbff",
+      "mask": "ffffffffffffffff00000000000000000000ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00000000ffff00ffff00000000ffff00000000000000000000"
+    },
+    {
+      "id": "video",
+      "name": "视频",
+      "group": "影音",
+      "keywords": "视频 video 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "000000000000000000e6ffffffffe6000000ffffffffffff80ff00ffffffffffffffff00ffffffffffff80ff00e6ffffffffe6000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "volume-high",
+      "name": "高音量",
+      "group": "影音",
+      "keywords": "高音量 volume-high 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "000012e900000000000000a9ff00fc900a00ffffffff000dad9300ffffffff00cb18e700ffffffff00b318e900ffffffff000eb07d000000a9ff00fc870100000012e90000000000"
+    },
+    {
+      "id": "volume-low",
+      "name": "低音量",
+      "group": "影音",
+      "keywords": "低音量 volume-low 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "00000012e900000000000000aaff0000000000ffffffff0000000000ffffffff00cb000000ffffffff00b4000000ffffffff00000000000000aaff0000000000000012e900000000"
+    },
+    {
+      "id": "volume-off",
+      "name": "静音",
+      "group": "影音",
+      "keywords": "静音 volume-off 影音 音乐 声音",
+      "color": "#ff646a",
+      "mask": "0000000012e900000000000000aaff0000000000ffffffff0000000000ffffffff0000000000ffffffff0000000000ffffffff00000000000000aaff0000000000000012e9000000"
+    },
+    {
+      "id": "warning",
+      "name": "警告",
+      "group": "其他",
+      "keywords": "警告 warning 其他",
+      "color": "#42dbff",
+      "mask": "00003eff3d000000000000aaffa9000000000017fbfffb180000000081ff00ff7f00000004e8ff00ffe70400005affffffffff560000c5ffff00ffffc20000ffffffffffffff0000"
+    },
+    {
+      "id": "wifi",
+      "name": "无线网络",
+      "group": "设备",
+      "keywords": "无线网络 wifi 设备 智能家居 硬件 wi-fi 网络 路由器",
+      "color": "#42dbff",
+      "mask": "34a0d8f7ebc8720d00b082310a1c4dc84100000000000000000000001aaaf0d57a00000000074201393c00000000000000000000000000001ff38e0000000000001ef48e00000000"
+    },
+    {
+      "id": "wrench",
+      "name": "扳手",
+      "group": "设备",
+      "keywords": "扳手 wrench 设备 智能家居 硬件",
+      "color": "#42dbff",
+      "mask": "0000001db36e000000000000c1fe00000000000000f5fc00007e0000000bedffffffb7000012ceffdee8ad170016d5ffd10f00000000afdad5130000000000adb218000000000000"
+    },
+    {
+      "id": "x",
+      "name": "叉号",
+      "group": "其他",
+      "keywords": "叉号 x 其他",
+      "color": "#42dbff",
+      "mask": "24bd11000028bc0f00c4ffcf112aecff920026e9ffd1eaffcd10000022e8ffffca0e00000022e4ffffca0e000027e7ffa4c9ffce1000beffa1010cc5ff8c0015820200000c860500"
+    },
+    {
+      "id": "yen",
+      "name": "日元",
+      "group": "数据",
+      "keywords": "日元 yen 数据 价格 股票 行情 财务",
+      "color": "#be98ff",
+      "mask": "a15c00000063a000000ad42e002ece0a0000002ad81cd62a000000ffffffffffffff0000000000ff0000000000ffffffffffffff0000000000ff0000000000000000ff0000000000"
+    },
+    {
+      "id": "zoom-in",
+      "name": "放大",
+      "group": "其他",
+      "keywords": "放大 zoom-in 其他",
+      "color": "#42dbff",
+      "mask": "0055cef6cc4c0000004de14d0f4fe53f0000cc3b00ff0047bf0000f406ffffff0df10000c53e00ff004ac9000047e24b0728d7da19000052cff3b5daffd40000000000001cdfd600"
+    },
+    {
+      "id": "zoom-out",
+      "name": "缩小",
+      "group": "其他",
+      "keywords": "缩小 zoom-out 其他",
+      "color": "#42dbff",
+      "mask": "0055cef6cc4c0000004de14d0f4fe53f0000cc3b00000047bf0000f406ffffff0df10000c53e0000004ac9000047e24b0728d7da19000052cff3b5daffd40000000000001cdfd600"
+    },
+    {
+      "id": "smart-meter",
+      "name": "智能电表",
+      "group": "设备",
+      "keywords": "智能电表 smart-meter electric meter 用电 功率 电表",
+      "color": "#57e4ff",
+      "mask": "00ffffffffffff000000ff00000000ff000000ff00ffff00ff000000ff00ffff00ff000000ff00000000ff000000ffffffffffff00000000ff0000ff00000000ffffffffffff0000"
+    },
+    {
+      "id": "ev-charge",
+      "name": "充电桩",
+      "group": "设备",
+      "keywords": "充电桩 ev-charge ev charge car 汽车 电动 充电",
+      "color": "#6bf498",
+      "mask": "00ffffffffff00000000ff000000ff00000000ff00ffffff00ff0000ff000000ff00ff0000ff00ffffff00ff0000ff000000ff00ff0000ffffffffff00ff00ff0000000000ff0000"
+    },
+    {
+      "id": "ceiling-light",
+      "name": "吸顶灯",
+      "group": "设备",
+      "keywords": "吸顶灯 ceiling-light light 灯光 照明",
+      "color": "#ffbf40",
+      "mask": "0000000000000000000000ffffffff00000000ffffffffffff0000ffffffffffffffff000000000000000000000000ff0000ff00000000ff00000000ff0000000000000000000000"
+    },
+    {
+      "id": "humidity-garden",
+      "name": "土壤湿度",
+      "group": "设备",
+      "keywords": "土壤湿度 humidity-garden soil plant 植物 土壤 浇水",
+      "color": "#55ef90",
+      "mask": "0000000000ffff00000000ff0000ffffff000000ffffffffff0000000000ffff00000000000000ffff0000000000ffffffffffff000000ff00000000ff00000000ffffffff000000"
+    }
+  ]
+}
